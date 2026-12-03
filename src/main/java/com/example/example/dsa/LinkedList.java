@@ -1,6 +1,6 @@
 package com.example.example.dsa;
 
-class Node1
+/*class Node1
 {
     int val;
     Node1 next;
@@ -10,7 +10,7 @@ class Node1
         this.next=null;
     }
 
-}
+}*/
 public class LinkedList {
 
     public static void main(String args[]) {
