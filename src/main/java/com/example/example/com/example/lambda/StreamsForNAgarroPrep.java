@@ -1,11 +1,16 @@
 package com.example.example.com.example.lambda;
 
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.ToString;
+
 import java.util.*;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
 
+@Data
 public class StreamsForNAgarroPrep {
 
 

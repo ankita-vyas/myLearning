@@ -45,7 +45,10 @@ class StringIsSubstringOfAnotherString {
             }
 
             if(j==m)
+            {
+                System.out.println(i +" ,"+j);
                 return true;
+            }
         }
         return false;
     }

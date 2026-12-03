@@ -30,7 +30,14 @@ public class SteadyStringChecker {
                 // Invalid character
                 output= false;
             }
-            map.put(c, map.get(c) + 1);        }
+            map.put(c, map.get(c) + 1);
+        }
+
+        // Step 3: check required characters
+       /* return map.getOrDefault('B', 0) == expected &&
+                map.getOrDefault('D', 0) == expected &&
+                map.getOrDefault('U', 0) == expected &&
+                map.getOrDefault('H', 0) == expected;*/
         for(char c:"BUDH".toCharArray())
         {
             if(map.get(c) !=target)
